@@ -482,6 +482,8 @@ go.opentelemetry.io/collector/confmap v1.73.0 h1:xUzv8YPwjf33wO0xe9i1tIOOZbhMBAp
 go.opentelemetry.io/collector/confmap v1.73.0/go.mod h1:3/ybPd05ehg8TY2XAQCv3zLoFwyNPLu2FdZu4Xc31wk=
 go.opentelemetry.io/collector/confmap/provider/envprovider v1.66.0 h1:P5D6oUJT9AHBZcfRptv1YUmZALCBhzAQK+ElrjGoWVo=
 go.opentelemetry.io/collector/confmap/provider/envprovider v1.66.0/go.mod h1:U3l/G2BP8uayX61cZPhN7dNogrHle9j8Ld+a4hgwh+c=
+go.opentelemetry.io/collector/confmap/provider/envprovider v1.73.0 h1:0/OjdK4rsOUAGNgW09z6WCgH0wGxE/53rK6ENk9k8pM=
+go.opentelemetry.io/collector/confmap/provider/envprovider v1.73.0/go.mod h1:zGBqp0t8Z15F4jtH7iHt80wo9nIKk4AbwF6tXOYX6cE=
 go.opentelemetry.io/collector/confmap/provider/fileprovider v1.66.0 h1:bhK31LuUumquvIoOiWjTtOGyvuTeQE91YwOkbQqlEqo=
 go.opentelemetry.io/collector/confmap/provider/fileprovider v1.66.0/go.mod h1:V465/UDMZhKVq/270P7NPM8hBnKgYY2P/I+IWLJLCi0=
 go.opentelemetry.io/collector/confmap/provider/httpprovider v1.66.0 h1:2kUPx8Sze7qGAemRSNKFGxo6zgK4Iw+M7VXMZhmxUzk=
